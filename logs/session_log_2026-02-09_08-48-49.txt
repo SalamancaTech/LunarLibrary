@@ -1,0 +1,14 @@
+[08:48:49] Session logging initialized.
+[08:48:49] Application started.
+[08:48:49] Starting model discovery...
+[08:48:49] Warning: Models directory not found at 'assets/models'.
+[08:48:49] Starting texture discovery...
+[08:48:49] Warning: Textures directory not found at 'assets/textures'.
+[08:48:49] Scene file not found: scene_log_2025-10-07_14-45-06.json, starting new scene.
+[08:48:54] Mode switched to: CREATE
+[08:49:10] Mode switched to: EDIT
+[08:49:11] Mode switched to: SELECTION
+[08:49:12] Mode switched to: STANDARD
+[08:49:13] Mode switched to: CREATE
+[08:49:13] Game Paused: True
+[08:49:15] No changes to merge into master scene.
